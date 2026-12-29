@@ -1,0 +1,73 @@
+package com.yyld.conair.pay.constants;
+
+import java.math.BigDecimal;
+
+/**
+ * @ClassName PayConstants
+ * @Description //TODO
+ * @Author yangj
+ * @Date 2022/8/12 11:20
+ * @Vresion 1.0
+ **/
+public final class PayConstants {
+
+    /*
+    URL
+
+支付宝网关（固定）。
+
+https://openapi.alipay.com/gateway.do
+APPID
+
+APPID 即创建小程序后生成。
+
+获取可查看 获取 APPID。
+
+PRIVATE_KEY
+
+开发者私钥，由开发者自己生成。
+
+获取可查看 接口加签方式。
+
+FORMAT
+
+参数返回格式，只支持 JSON（固定）。
+
+JSON
+
+CHARSET
+
+编码集，支持 GBK/UTF-8。
+
+开发者根据实际工程编码配置。
+
+ALIPAY_PUBLIC_KEY
+
+支付宝公钥，由支付宝生成。
+
+获取详情可查看 接口加签方式。
+
+SIGN_TYPE
+
+生成签名字符串所使用的签名算法类型，目前支持 RSA2 和 RSA，推荐使用 RSA2。
+     */
+    public final static String ALIPAY_APPID = "2021003144657033";
+    public final static String ALIPAY_URL = "https://openapi.alipay.com/gateway.do";
+    // 应用公钥 //MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqlhXUniLdwYR8/nYiWar4ygPpCSZyqkeE9YG7g0eqsrSkEhN5QfkvGQ01D2iqi2ELh1dPBbIp06E2iuPxz3y2y48DUkJX2ZkVNsjVFehsWFf0U139Aj2Bbj1hioIzWGRnDpjoEByFwv15rvzpJIfGQzzIroFGRntMUwxtsE+NOjbn7vxy9RqzVKenhaYguiRGQttR0D+HQCnY2R4jFN3rAgbIb+TrtMF4DvzOdpXj8J5OAY/v9DJspdncCBDgQ2m/vF5P9jQw89yZPgOfUu3AHhLXM0vG8CrUXwsYhdx8+Gj4pmuus8SLZu5L1S2fGbARzQiU7mHwu98W33jTv0CeQIDAQAB
+    public final static String PRIVATE_KEY = "MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCOgaPEK+G+Ibu+PWfFpwvZD/aVi/XC8veqzoqktAjTb027AotfR+RDlAW/Ff/Leq0Pxt/BauUYRNU5t3pd59A+L+S+pFfyxmmSHXqdJcyi9f3hQnauMp3OWALgLfsFYXGzZtOM23LevISCtmgfkNubRFdcOTHkU7VMARiLl4I6Mgx755ZSxTN6M4OSDTynKJCYjLIQRFKQ71T388vwWXTaHvDAyPYgOix5hlTzfFH12amAIOz3UekK5dM6i359AgoXiFZK2IIw20PqSlQvueQ808zDOXUIm/Yy+Bog73390x/CJcknxP7l4rxyElYuaIp50Cf5TVhfpOzA8IfXda8jAgMBAAECggEAYYhMw1idOfnwerWgLmCz9S29wIB4BaMw6tBNh4hIeh01gAavyNh1W+MVQ8EUvvkJNUERp1k3zrJdlREESPz9Q3KYBfqIzvoJCx3t61wRgH8H8YIBpBu0caM+5JvTr80Peo+nvkH7joJL1wJspR4Jj2zotY/Xm8PG02v0lqVtVdIeg2vb/LOtbUksi0zC4/IsOPzgzIUreymU7zmYcqv22R7zstdKyWTcQC4QOwnm1RsBoB/LOoYNwovWqipLXEbejJqLeo4OJQns9P0nC5VVHqqstRfebWlS5KTopqYp/Z+fUsQCwzLvUWst3bKr8AUApDqEZIlxSru+46aGN9eqYQKBgQDf5LSqhYDdd3FcWX/ooO0ABzo49SnktzeJ3ph8ofAw2X7HOV7/PWg2zNiAUrXqz9yzgIZNv2KjsOhBSbrtg5vrpSYdi+RQVVK5dw0n8d2LpTtUqlF9zrVKJ1VHjLvfAG13X8K3heAclVtVzn8V4M0cd5Q4bAQAzK+Roc4uLaKNKQKBgQCi8Sgr9haVrVaDMuIDfSJ8Q/gXgFGNHR3IvjTVEzBUz23OiuyNTna+9RfB+E2T7zKsxBcpR2ILk+Zvz3SFHGglY9isNj3INQxEjVI4tr3Os4RzfK4BCR2WRCP2XetoRLgUJjwXCT7aRsoLcOba+EyD7fdaHVS5P+X4juN3f+YXawKBgCQms51NDS+1V5KHyQVw5pO4lwgXXfpWMxuJ26lUJIpes//LHbGs4qTmkpa1xDXz9jjtqcHoAy9XI0lXdF1hgM2dzve6XNUz0bWsqW0nupQPy/KxxZLAy7j7fOOer78kPIin57LmZPd4jlTekNqhf7z2+fHaTxMp+bdUHwyJxdNxAoGBAJuKWS6d2zFGJi9XgyiRazn0J/9HHpH2GVhnOUes6ZYL7GYdd3HsVK40iFlBDc0JqPYCuZlN6uniZTaWckQeucv3Y/4ASTm0aeGGhdZdmxKVivozKmcSrIukwC+NuAnwj0est+/Fg5oZuQTy4WxlWaUWo+gB175+oKiEvd502M/BAoGAZ8W3KvoI1ByLKxclQ/xzgRft75vM1UY30YS5MpZUomqtEU4cqPes6tP9NQ+wngRarqVU2mRV1RgxLm9QtOWWIabrKDcA1oiBCv8kwrGY0DqPHx8UA3VgQ4ePMxZmKtW0TMycWJGu77pFOGCDy62nhZvS0Jb594MHrXJWukHpPq4=";
+    public final static String ALIPAY_FORMAT = "JSON";
+    public final static String ALIPAY_CHARSET = "UTF-8";
+    public final static String ALIPAY_PUBLIC_KEY = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlF+TAZy8Z9bI6T2WsArsgvpkZotzIrfJvzDryWJDPf7S+sNx+srT20GEujDV5GzqigsxBMcGpcUVPysLzl2eTUF+xgK2aFmqWpISvqoyeiNWOkeqBZn0BDXAEI+wu5elxbSfSPhC8TKX00dJ2CeY7hmbl6BsEKaJXPaBdtrxneShESgkYPF3QgADrpwe8OgWTqNfH+oh6AYzrCLapt1m31tmaTZx30U/HQi8VaZ5OOYRYec5rZjuKAKkeOB0hdR4jNOuQj4rv3/SLjryJqJbgRYx+B4ppaCZDC1ypsJuC8r8WsUrFpSLUUTx1Yqwa0uBfB2m0LqKA2bhQF2VyxV5CwIDAQAB";
+    public final static String ALIPAY_SIGN_TYPE = "RSA2";
+
+    public final static String app_cert_path = "D:/pay/alipay/CSR/www.yiyld.com.csr";
+    public final static String alipay_cert_path = "D:/pay/alipay/CSR/www.yiyld.com_公钥.txt";
+    public final static String alipay_root_cert_path = "D:/pay/alipay/CSR/www.yiyld.com_私钥.txt";
+
+
+    //西格兔 应用
+    public final static String XGT_APP_ID_ = "2016120103696853";
+    public final static String XGT_PRIVATE_KEY_ = "MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCbjTGkQAF53GQm19eHNIpPDiuTxHlZrf9+md3rt2NlbdQwXZca0zNGPMfrW4VqVj59XRrpDK5uyYbxa5L19//YsUO81Tw5X7Tmek7/OakFtZ5Fa0ZmoXQmyiS4jEyR8//MRiqHhkJsc6NNWBS0wqroW2fxD1PJUpV5De+j2JcjXT1tD04DBlkf3SsVLMwnjFsHVHtkfbywPFvKH1vO62DehS0xNXoPfQlzGz6VLddI5IT9DvsAmwlK7T9hIoaljfh1QFftnXfu9Objh92QGzEoZkWM4+YTCPKiZrRyEQdsrg+edGDkZJacE7Ot6pAOM1hxH2Cypuaj6DsXwA+zhUhzAgMBAAECggEALtOdexWtnBLFr4/QmSou7MeWRMCjy2R/AoytavVlHbanZvv1riSgTeekQ2zkx/M4kqLBpCCmLkHKtsiskBFdWs1aV/FVVOxD2BI/z8N653YaNEmsAt9dyQOXdFr//fwXKFaDHRNE0cMqCPGYIiZsLtC9hKsZjQSobK3OU2Ozc/h1FBhEj169kxVMNdIyM4/FZLc8K2+Fvwbyuc79T/JQnVNuV/piHJv6ghF7RxRSGOuzcOQh5wWjOHVASkJpM76HqiyeDOGBry/PYC1KzrNtBD2o36FpAhDca3TUPBwnN8SJ0SiCkLJshYSWcDCF1rZ4gBKExM6wlXkTh3NaGnnoWQKBgQD9orBJKDKyoh8JqA1IypUiStNfXYZqBuwjn4rGjOoQXISH4mFKdch2GNqfTitb3TCqAQ1P3VJl0EPQuXi3c7dATpDjmaICd41hZTufYZiMt6yJtUrOyOKit9hlGA2j254J+jszxKJcvRH2Jabxx4jToCm9EilzNg/+QucrvJXMRQKBgQCdAGyIAZGUBBHwBpiJ0LXc7RPhaB69t78WiUF1VpBM/vwsYYSAEEb6826hRLSIt8GoMHkqYHHcEMKR1rev/7DPyK9SXSYhBhSCAMYmpMTZQZn+UET8g6xVSLsvMsTx7OibXEf46BsES3G/i+KIZU+bgQCUcOOG0BbLRe7dRXO5VwKBgQD9Yko6y63aR5w6SWj8D2Ztm9MOsqBVzBScggZh1OUA82xzU/VeLczWLn46KB2o6JB1RhfGcZSfojAdlSzEGRY5aEPXHOR9EnJrmna2AwojilsUN8lES+weIwxL8nut9vkrfpEmZorNmxUWkwb1BCHtSVRpTnuaXagcmznWt8/vAQKBgQCY5eDMUzrDO3N8ne/Px0JVdUz3J79IY7nk6Kam7zZ4xZowXof7b96wZoJG6/Ilc09VzF8ztdksx+W0wbcB37EBqh+TxsNrRdCTCs3utGhAbHLcCLAmetVJ+RrSTE8gi+e75ZLyBJjLBe4w7LoguwlcF7XI2me60sxgCislso2Q4QKBgHFgK/l12yyT39KCDNoXeSpF7ebOVH27qRZ8j31owiIuE+ysKL+ZGGGojMTHPRJ/MfnEWt4rbxUBPklesw4IDbhF4UW/4Q9rCa91Qr9XNZPbFjdoudY2Iv74CEEmHzDyxeGh71i16KK8oqk5WelQNLNl5mEfTiaqLn508BdF59Ta";
+    public final static String XGT_ALIPAY_PUBLIC_KEY_ = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiDPPzYHyd/O8dDFsLE/DWkhKXaAiI/ILn+kTCnqN1i7F5qjDmnlOz01cDImU9QfoR+EIkmXqiGg2gsRBp/TQ2F4+KXhiGMZRT9eLQXb+51GUo/6OdtZBFXMLaNYTrcGVHvymZB5diBVeH3ZoqEB97vQgOYIZncJvnXohmmmsRry1jEjrZyLVdmweX8D27n2Liztdv3copHuTL5GAZH1y1Ppmc+OuBYAtnGfUgucLi9khVU3VBM/KZr52APrjzYcnFjDV6+y1KJyV28ZD8Z0S/b+2PNBV0EPeOcML7YgYQVRz8U7e9vJjEnxgZddgyJkj6TT2DkyMsM+em5OpXqhKbQIDAQAB";
+
+}
